@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel de Administración</title>
+</head>
+<body>
+  <div id="admin-panel" style="display:none;">
+    <h2>Panel de Administración</h2>
+    <form id="form-categoria">
+      <input type="text" id="nombre-categoria" placeholder="Nombre de categoría">
+      <button type="submit">Agregar categoría</button>
+    </form>
+    <form id="form-producto">
+      <input type="text" id="nombre-producto" placeholder="Nombre del producto">
+      <select id="categoria-producto"></select>
+      <input type="number" id="precio-producto" placeholder="Precio">
+      <input type="number" id="stock-producto" placeholder="Stock">
+      <button type="submit">Agregar producto</button>
+    </form>
+  </div>
+
+  <!-- 👇 Importante: cargar el mismo main.js -->
+  <script src="Js/main.js"></script>
+</body>
+</html>

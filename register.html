@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - El Turcazo</title>
+    
+    <link rel="stylesheet" href="Css/login.css">
+</head>
+<body>
+
+    <main class="login-wrapper">
+        <section class="login-card">
+            <header class="login-header">
+                <h2 class="brand-title">El Turcazo</h2>
+                <h1>Registro</h1>
+                <p>Crea tu cuenta para acceder a todo nuestro catálogo</p>
+            </header>
+
+
+            <form id="form-registro"  action=""  method="post" class="login-form">
+          
+                <div class="field-container">
+                    <input type="text" id="nombre" name="nombre" placeholder=" " required>
+                    <label for="nombre">Usuario</label>
+                </div>
+
+                <div class="field-container">
+                    <input type="email" id="correo" name="correo" placeholder=" " required>
+                    <label for="correo">Correo Electrónico</label>
+                </div>
+
+       \
+                <div class="field-container">
+                    <input type="password" id="contrasena" name="contrasena" placeholder=" " required>
+                    <label for="contraseña">Contraseña</label>
+                </div>
+
+                <div id="mensaje"></div>
+
+                <button type="submit" id="btningresar" class="login-button">Registrarte</button>
+            </form>
+
+            <footer class="form-footer">
+                <a href="login.html">¿Ya tienes cuenta? Inicia sesión</a>
+            </footer>
+        </section>
+    </main>
+
+    <script src="Js/register.js"></script>
+</body>
+</html>

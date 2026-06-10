@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="Css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>Licorería El Turcazo</title>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">El Turcazo</div>
+        <ul class="nav-links">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="cervezas.html">Catálogo</a></li>
+           <li class="nav-item-marcas">
+                <a href="#">Marcas ▾</a>
+                
+              
+                <div class="mega-dropdown">
+                   
+                    <div class="column">
+                        <h3>🥃 Rones</h3>
+                        <div class="logo-grid">
+                            <a href="ron.html" class="logo-item">Flor de Caña</a>
+                            <a href="ron internacional.html#bacardi" class="logo-item">Bacardí</a>
+                            <a href="ron internacional.html#havana" class="logo-item">Havana Club</a>
+                            
+                        </div>
+                    </div>
+    
+                
+                    <div class="column">
+                        <h3>🍻 Cervezas</h3>
+                        <div class="logo-grid">
+                            <a href="cervezas.html#toña" class="logo-item">Toña</a>
+                            <a href="cervezas.html#victoria" class="logo-item">Victoria</a>
+                            <a href="cervezas internacionales.html#heiniken" class="logo-item">Heineken</a>
+                            <a href="cervezas internacionales.html#corona" class="logo-item">Corona</a>
+                        </div>
+                    </div>
+    
+                    
+                   
+                    </div>
+                </div>
+            </li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+        <div class="usuario-login">
+            <div class="caja-buscador">
+                <input type="text" id="input-buscador" placeholder="Buscar licor...">
+                <button id="btn-buscar">🔍</button>
+            </div>
+            
+            <div class="icono-carrito" id="abrir-carrito">
+                🛒 <span id="contador-carrito">0</span>
+            </div>
+            <div id="auth-block">
+            <a href="login.html" class="btn-login" id="btn-login">👤 Iniciar Sesión</a>
+            <a href="register.html" class="btn-registro">👤 Registrarte</a>
+           
+        </div>
+
+    <div id="perfil-block" style="display:none;">
+        <span id="usuario-saludo"></span>
+        <button id="btn-logout" class="btn btn-outline-danger btn-sm ms-4">
+    🔒 Cerrar sesión
+</button>
+    </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Licorería El Turcazo</h1>
+            <p>Descubre nuestra selección exclusiva de cerveza y licores a nivel nacional y a buen precio.</p>
+            <a href="cervezas.html" class="btn-principal">Ver Catálogo</a>
+        </div>
+    </header>
+
+    <div class="contenedor-layout">
+        <aside class="sidebar">
+            <h3>Categorías</h3>
+            <ul>
+                <li><a href="cervezas.html">Cervezas Nacionales</a></li>
+                <li><a href="ron.html">Ron Nacional </a></li>
+                <li><a href="saborizada.html">Bebidas Alcoholica</a></li>
+                <li><a href="ron internacional.html">Rones Internacionales</a></li>
+                <li><a href="cervezas internacionales.html">Cervezas Internacionales</a></li>
+            </ul>
+        </aside>
+
+        <main class="contenido-principal" id="catalogo">
+            <section class="destacado">
+                <div class="texto-destacado">
+                    <h2>La Joyita</h2>
+                    <p>Dicen que el alcohol mata las bacterias... pero con un trago de La Joyita, ¡hasta los virus te piden perdón!  Consuma bajo su propio riesgo (y el de su hígado)."</p>
+                </div>
+                <img src="Imagenes/joyita.png" alt="La Joyita" class="img-joyita">
+            </section>
+
+       <div class="row g-4 p-4">
+    
+    <div class="col-12 col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="text-center p-3">
+                <img src="Imagenes/berry.png" alt="Spark Triple Berry" style="height: 220px; width: 100%; object-fit: contain;">
+            </div>
+            <div class="card-body d-flex flex-column text-center">
+                <h5 class="card-title fw-bold">Triple Berry</h5>
+                <p class="card-text fs-5" style="color: #800020; font-weight: bold;">C$45.00</p>
+                <button class="btn w-100 rounded-pill mt-auto btn-comprar" style="border: 2px solid #800020; color: #800020; font-weight: 600;">Agregar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="text-center p-3">
+                <img src="Imagenes/Boreal.png" alt="Cerveza Boreal" style="height: 220px; width: 100%; object-fit: contain;">
+            </div>
+            <div class="card-body d-flex flex-column text-center">
+                <h5 class="card-title fw-bold">Cerveza Boreal</h5>
+                <p class="card-text fs-5" style="color: #800020; font-weight: bold;">C$55.00</p>
+                <button class="btn w-100 rounded-pill mt-auto btn-comprar" style="border: 2px solid #800020; color: #800020; font-weight: 600;">Agregar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="text-center p-3">
+                <img src="Imagenes/Heiniken.jpeg" alt="Heineken" style="height: 220px; width: 100%; object-fit: contain;">
+            </div>
+            <div class="card-body d-flex flex-column text-center">
+                <h5 class="card-title fw-bold">Heineken</h5>
+                <p class="card-text fs-5" style="color: #800020; font-weight: bold;">C$55.00</p>
+                <button class="btn w-100 rounded-pill mt-auto btn-comprar" style="border: 2px solid #800020; color: #800020; font-weight: 600;">Agregar</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+        </main>
+    </div>
+
+
+    
+
+    <footer>
+        <div class="footer-contenido">
+            <h2>El Turcazo</h2>
+            <p>Promovemos el consumo moderado de bebidas alcohólicas. El exceso de alcohol es perjudicial para la salud © 2026 César Vanegas.</p>
+        </div>
+    </footer> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="Js/main.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+    /* Paleta de colores basada en Licorería El Turcazo */
+    --color-vino: #8A1538;       /* El tono burdeos de tus botones principales */
+    --color-vino-hover: #630e27; /* Tono más oscuro para estados interactivos */
+    --bg-oscuro: #0b0f17;        /* Fondo oscuro profundo de alta gama */
+    --texto-principal: #0f172a;  /* Gris pizarra muy oscuro para títulos */
+    --texto-secundario: #64748b; /* Gris suave para subtítulos */
+    --borde-input: #e2e8f0;      /* Gris limpio para los bordes */
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    /* Mantenemos el flexbox original para centrar la tarjeta */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+
+    /* LA MAGIA DEL FONDO: Gradiente oscuro combinado con tu foto */
+    background-image: linear-gradient(
+        rgba(11, 15, 23, 0.75), 
+        rgba(11, 15, 23, 0.85)  
+    ), 
+    url('../Imagenes/login.png'); /* ⚠️ CAMBIA ESTO POR EL NOMBRE DE TU FOTO REAL */
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.login-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: #ffffff;
+    padding: 3.5rem 3rem;
+    border-radius: 24px;
+    /* Sombra multicapa ultra suave que le da un aspecto flotante y limpio sin verse ruidosa */
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3), 
+                0 8px 16px -6px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 460px;
+}
+
+.login-header {
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+/* Estilo elegante para el nombre de la marca arriba del inicio */
+.brand-title {
+    font-family: 'Georgia', serif;
+    color: var(--color-vino);
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.5px;
+}
+
+.login-header h1 {
+    font-size: 2rem;
+    color: var(--texto-principal);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.login-header p {
+    color: var(--texto-secundario);
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    line-height: 1.4;
+}
+
+.login-form {
+    display: block;
+}
+
+.field-container {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.field-container input {
+    width: 100%;
+    padding: 18px 16px;
+    border: 1.5px solid var(--borde-input);
+    border-radius: 12px;
+    outline: none;
+    font-size: 0.95rem;
+    color: var(--texto-principal);
+    background: #f8fafc;
+    transition: all 0.25s ease-in-out;
+}
+
+.field-container label {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    pointer-events: none;
+    font-size: 0.95rem;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Efecto Label Flotante perfeccionado */
+.field-container input:focus ~ label,
+.field-container input:not(:placeholder-shown) ~ label {
+    top: 0;
+    font-size: 0.8rem;
+    background: #ffffff;
+    padding: 0 6px;
+    margin-left: -4px;
+    color: var(--color-vino);
+    font-weight: 600;
+}
+
+/* Estado de enfoque (Focus) en los inputs */
+.field-container input:focus {
+    border-color: var(--color-vino);
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(138, 21, 56, 0.08);
+}
+
+/* Estilo para el contenedor de mensajes de JS (Error/Éxito) */
+#mensaje {
+    text-align: center;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #dc2626; /* Color de error por defecto, puedes heredar o cambiar desde JS */
+    min-height: 20px;
+}
+
+/* El Botón Principal de Acción */
+.login-button {
+    width: 100%;
+    padding: 16px;
+    background: var(--color-vino);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    margin-top: 0.5rem;
+    box-shadow: 0 4px 12px rgba(138, 21, 56, 0.2);
+}
+
+.login-button:hover {
+    background: var(--color-vino-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(138, 21, 56, 0.3);
+}
+
+.login-button:active {
+    transform: translateY(1px);
+}
+
+/* Footer con los enlaces inferiores */
+.form-footer {
+    margin-top: 2.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.form-footer a {
+    color: var(--texto-secundario);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.form-footer a:hover {
+    color: var(--color-vino);
+}
+
+/* Línea divisoria elegante entre los links */
+.divider {
+    width: 1px;
+    height: 12px;
+    background: #cbd5e1;
+    display: inline-block;
+}

@@ -1,0 +1,850 @@
+/* Reseteo general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6f8; /* Fondo gris súper clarito y limpio */
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
+    color: #1a1a1a;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .logo {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #800020; /* Rojo vino elegante */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #800020;
+}
+
+/* --- HERO SECTION (Banner gigante) --- */
+.hero {
+    /* Imagen directa de internet para que veas el efecto */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 60vh; /* Ocupa el 60% de la pantalla */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.btn-principal {
+    background-color: #800020;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-principal:hover {
+    background-color: #5c0017;
+    transform: scale(1.05);
+}
+
+/* --- LAYOUT CENTRAL --- */
+.contenedor-layout {
+    display: flex;
+    max-width: 1200px;
+    margin: 50px auto;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+/* --- SIDEBAR --- */
+.sidebar {
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    height: fit-content;
+}
+
+.sidebar h3 {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 15px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #555;
+    transition: color 0.3s, padding-left 0.3s;
+}
+
+.sidebar a:hover {
+    color: #800020;
+    padding-left: 5px; /* Pequeña animación hacia la derecha */
+    font-weight: 600;
+}
+
+/* --- CONTENIDO PRINCIPAL --- */
+.contenido-principal {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.destacado {
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+}
+
+.texto-destacado h2 {
+    color: #800020;
+    margin-bottom: 15px;
+}
+
+.img-joyita {
+    width: 150px;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* --- PRODUCTOS (Grid y Tarjetas) --- */
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card-producto {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-producto:hover {
+    transform: translateY(-10px); /* La tarjeta sube al pasar el mouse */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.placeholder-img {
+    font-size: 4rem; /* Un emoji gigante como imagen de prueba */
+    margin-bottom: 15px;
+}
+
+.card-producto h4 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.precio {
+    color: #800020;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.btn-comprar {
+    background-color: transparent;
+    border: 2px solid #800020;
+    color: #800020;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: #800020;
+    color: white;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.imagen-tarjeta {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    object-position: center;
+    width: 100%;
+    height: 320px;
+}
+
+/* --- BOTÓN DE LOGIN EN EL NAVBAR --- */
+.btn-login {
+    text-decoration: none;
+    color: #800020; /* El color rojo vino del tema */
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 2px solid #800020;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Da un pequeño espacio entre el icono y el texto */
+}
+
+.btn-login:hover {
+    background-color: #800020;
+    color: white;
+}
+
+/* Le damos Flexbox a la caja para poner los botones en fila */
+.usuario-login {
+    display: flex;
+    gap: 15px; /* Este es el espacio de separación entre los dos botones */
+    align-items: center; /* Los centra verticalmente */
+}
+
+/* Estilo para el nuevo botón de Registro */
+.btn-registro {
+    background-color: #800020; /* Fondo color vino */
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 8px 20px;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-registro:hover {
+    background-color: #5c0017; /* Se oscurece al pasar el mouse */
+}
+
+
+/* Reseteo general y fuentes base de tu proyecto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6f8; 
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
+    color: #1a1a1a;
+}
+
+/* =========================================
+   ESTILOS DE TU NAVBAR ORIGINAL
+   ========================================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .logo {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #800020; 
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #800020;
+}
+
+/* Botones de Login/Registro */
+.usuario-login {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn-login {
+    text-decoration: none;
+    color: #800020;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 2px solid #800020;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-login:hover {
+    background-color: #800020;
+    color: white;
+}
+
+.btn-registro {
+    background-color: #800020;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 8px 20px;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-registro:hover {
+    background-color: #5c0017;
+}
+
+/* =========================================
+   ESTILOS DEL NUEVO MEGA MENÚ
+   ========================================= */
+.nav-item-marcas {
+    position: relative; 
+    padding-bottom: 20px; /* Área invisible para no perder el hover */
+    margin-bottom: -20px;
+}
+
+.mega-dropdown {
+    display: none; /* Oculto por defecto */
+    position: absolute;
+    top: 50px; 
+    left: -250px; /* Centrado respecto al botón */
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border-radius: 12px;
+    width: 700px;
+    z-index: 200;
+    padding: 30px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    border-top: 4px solid #800020; /* Borde rojo vino */
+}
+
+.nav-item-marcas:hover .mega-dropdown {
+    display: grid; 
+}
+
+.mega-dropdown {
+    display: none; 
+    position: absolute;
+    top: 45px; 
+    left: -150px; /* Lo ajustamos un poco para que quede centrado bajo el botón */
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); 
+    border-radius: 12px;
+    width: 500px; /* Reducimos el ancho de 700px a 500px para 2 columnas */
+    z-index: 200;
+    padding: 30px;
+    grid-template-columns: repeat(2, 1fr); /* AQUÍ ESTÁ LA MAGIA: Cambiamos a 2 columnas */
+    gap: 40px; /* Aumenté un pelín la separación para que se vean bien divididos */
+    border-top: 4px solid #800020; 
+}
+
+.logo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.logo-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f6f8;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    height: 50px;
+    text-decoration: none !important; 
+    color: #555 !important; 
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.8rem !important;
+    font-weight: 600;
+    text-align: center;
+    padding: 5px;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s, color 0.3s;
+    text-transform: capitalize !important;
+}
+
+.logo-item:hover {
+    transform: translateY(-3px) scale(1.03); 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-color: #800020;
+    color: #800020 !important;
+}
+
+.joyita-especial {
+    background-color: #fff0f0;
+    border-color: #ffcccc;
+    color: #d32f2f !important;
+}
+
+.joyita-especial:hover {
+    border-color: #d32f2f;
+    background-color: #ffe6e6;
+}
+
+/* =========================================
+   BUSCADOR Y CARRITO (Proyecto)
+   ========================================= */
+.caja-buscador {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 2px 10px;
+    background-color: #fff;
+}
+
+#input-buscador {
+    border: none;
+    outline: none;
+    padding: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    width: 120px;
+}
+
+#btn-buscar {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.icono-carrito {
+    font-size: 1.2rem;
+    cursor: pointer;
+    position: relative;
+    margin-right: 15px;
+}
+
+/* El circulito rojo con el número de productos */
+#contador-carrito {
+    background-color: #800020;
+    color: white;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;
+    position: absolute;
+    top: -8px;
+    right: -10px;
+}
+
+/* --- CONFIGURACIÓN DEL BOTÓN HAMBURGUESA --- */
+.menu-toggle {
+    display: none; /* Oculto en computadoras */
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: #800020; /* Color vino para mantener la estética de tu página */
+    cursor: pointer;
+}
+
+/* =========================================
+   DISEÑO PARA PC (VISTA NORMAL)
+   ========================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* Mantén el padding o background que ya tenías aquí */
+}
+
+/* Esta es la regla clave que arreglará tu problema */
+.contenedor-enlaces {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Empuja los enlaces a la izquierda y los botones a la derecha */
+    flex: 1; /* Hace que ocupe todo el espacio sobrante al lado del logo */
+    margin-left: 30px; /* Separa el menú del logo */
+}
+
+/* Aseguramos que tus listas de navegación sigan horizontales */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Aseguramos que tu buscador y botones sigan horizontales */
+.usuario-login {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espacio entre el buscador, carrito y botones */
+}
+
+
+
+
+/* --- DISEÑO RESPONSIVO PARA CELULARES --- */
+@media (max-width: 991px) {
+    .menu-toggle {
+        display: block; /* Muestra el botón en celular */
+    }
+
+    /* Aseguramos que el navbar distribuya el logo y el botón a los lados */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap; /* Permite que el menú caiga abajo */
+    }
+
+    .contenedor-enlaces {
+        display: none; /* Oculto hasta que se presione el botón */
+        flex-direction: column;
+        width: 100%;
+        background-color: white;
+        padding: 20px 0;
+        border-top: 1px solid #eee;
+        margin-top: 15px;
+    }
+
+    /* La clase que el JavaScript agregará para mostrar el menú */
+    .contenedor-enlaces.activo {
+        display: flex;
+    }
+
+    /* Acomodamos los enlaces y el buscador en forma vertical */
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 20px;
+        padding: 0;
+    }
+
+    .usuario-login {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+}
+
+
+/* =========================================
+   ADAPTACIÓN GENERAL PARA CELULARES
+   ========================================= */
+@media (max-width: 768px) {
+    /* 1. El Banner Principal (Hero) */
+    .hero {
+        padding: 40px 15px; /* Reduce los espacios en blanco */
+        text-align: center;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem; /* Achica el título para que no se desborde */
+    }
+    
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    /* 2. Estructura Principal (Sidebar y Catálogo) */
+    .contenedor-layout {
+        display: flex;
+        flex-direction: column; /* Apila la barra lateral arriba y los productos abajo */
+    }
+
+    /* 3. La Barra Lateral de Categorías */
+    .sidebar {
+        width: 100%; /* Ocupa todo el ancho en el celular */
+        margin-bottom: 20px;
+        padding: 15px;
+        border-right: none;
+        border-bottom: 2px solid #eee; /* Cambia la línea divisoria hacia abajo */
+    }
+
+    /* Reorganiza las categorías para que no formen una lista larguísima */
+    .sidebar ul {
+        display: flex;
+        flex-wrap: wrap; 
+        gap: 10px;
+        padding-left: 0;
+    }
+
+    .sidebar ul li {
+        list-style: none;
+        width: 48%; /* Pone los enlaces de categorías en dos pequeñas columnas */
+        text-align: center;
+    }
+
+    .sidebar ul li a {
+        display: block;
+        background-color: #f8f9fa;
+        padding: 8px;
+        border-radius: 5px;
+        font-size: 0.9rem;
+    }
+
+    /* 4. Pie de página */
+    .footer-contenido {
+        text-align: center;
+        padding: 20px 15px;
+        font-size: 0.9rem;
+    }
+    
+    /* 5. Ajuste de imagen destacada (La Joyita) */
+    .img-joyita {
+        max-width: 100%;
+        height: auto;
+        margin-top: 15px;
+    }
+    
+    .destacado {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* =========================================
+   1. DISEÑO DE LA BARRA (PC Y CELULAR)
+   ========================================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+    flex-wrap: wrap; /* Fundamental para que no se desborde en celular */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* =========================================
+   2. DISEÑO EXCLUSIVO PARA COMPUTADORA (PC)
+   ========================================= */
+.contenedor-enlaces {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 30px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.usuario-login {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* El botón hamburguesa nace oculto en PC */
+.menu-toggle {
+    display: none; 
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: #800020; /* Color vino de El Turcazo */
+    cursor: pointer;
+}
+
+/* =========================================
+   MODO CELULAR (MENÚ FLOTANTE COMPACTO)
+   ========================================= */
+@media (max-width: 991px) {
+    /* 1. Preparamos la barra superior para que el logo y botón queden a los lados */
+    .navbar {
+        position: relative; /* Clave para que el menú flote debajo de esta barra */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+    }
+
+    /* 2. Mostramos el botón de las 3 rayitas */
+    .menu-toggle {
+        display: block; 
+        font-size: 30px;
+        color: #800020; /* Tu color vino */
+        background: transparent;
+        border: none;
+    }
+
+    /* 3. OCULTAMOS EL MENÚ Y LO HACEMOS FLOTANTE */
+    .contenedor-enlaces {
+        display: none; /* ¡Nace oculto sí o sí! */
+        position: absolute; /* Esto hace que flote sobre la página */
+        top: 100%; /* Lo pone justo debajo de la línea del navbar */
+        left: 0;
+        width: 100%;
+        background-color: white;
+        box-shadow: 0px 8px 16px rgba(0,0,0,0.2); /* Sombrita elegante */
+        z-index: 1000; /* Asegura que no lo tape ninguna imagen de la página */
+        padding: 20px;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* 4. Esta es la clase que el JavaScript enciende al hacer clic */
+    .contenedor-enlaces.activo {
+        display: flex !important; /* El !important le gana a cualquier regla de Bootstrap */
+    }
+
+    /* Alineamos los enlaces y botones al centro para que se vea ordenado */
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .usuario-login {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+}
+
+
+/* --- ESTILOS DEL USUARIO LOGUEADO --- */
+.perfil-usuario {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.texto-saludo {
+    color: #800020;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.btn-cerrar {
+    background: transparent;
+    border: 1px solid #800020;
+    color: #800020;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-cerrar:hover {
+    background-color: #800020;
+    color: white;
+}
+
+#btn-logout {
+    font-weight: 600;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+#btn-logout:hover {
+    background-color: #dc3545;
+    color: white;
+}

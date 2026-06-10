@@ -1,0 +1,113 @@
+/* =========================================
+   ESTILOS PREMIUM - EL TURCAZO REGISTRO
+========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif; /* Tipografía más moderna */
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Fondo oscuro profundo con un toque de azul medianoche */
+    background: radial-gradient(circle at center, #1e1b26 0%, #0b0f17 100%);
+    color: #fff;
+    padding: 20px;
+}
+
+/* Caja de registro con Glassmorphism mejorado */
+.login {
+    background: rgba(255, 255, 255, 0.05); /* Transparencia más sutil */
+    backdrop-filter: blur(20px); /* Desenfoque más profundo */
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 45px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.login h2 {
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Inputs mejorados para escritura cómoda */
+input {
+    width: 100%;
+    padding: 16px 20px;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    color: #fff;
+    outline: none;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+input:focus {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #8A1538; /* El vino tinto de tu marca */
+    box-shadow: 0 0 0 4px rgba(138, 21, 56, 0.2);
+}
+
+/* Botón elegante */
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #8A1538; /* Tu color vino tinto */
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background: #630e27; /* Un tono más profundo al pasar el mouse */
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(138, 21, 56, 0.3);
+}
+
+/* Link inferior */
+a {
+    color: #4ecca3;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Optimización móvil */
+@media (max-width: 480px) {
+    .login {
+        padding: 30px;
+    }
+}
